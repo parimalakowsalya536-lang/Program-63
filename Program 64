@@ -1,0 +1,16 @@
+class Solution:
+    # Function to count the frequency of all elements from 1 to N.
+    def frequencyCount(self, arr):
+        n = len(arr)
+        # Create a result array of size n initialized with 0
+        res = [0] * n
+        
+        # Traverse the input array
+        for x in arr:
+            # Check if x is within the valid range [1, n]
+            # (Though constraints say it is, it's good practice)
+            if 1 <= x <= n:
+                # Increment the count at the corresponding 0-indexed position
+                res[x - 1] += 1
+                
+        return res
